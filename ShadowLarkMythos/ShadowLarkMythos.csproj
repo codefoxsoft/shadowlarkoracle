@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Resources\app_icon.ico</ApplicationIcon>
+    <AssemblyName>ShadowlarksOracle</AssemblyName>
+    
+    <!-- MSIX Packaging Configuration -->
+    <GenerateAppxPackageOnBuild>true</GenerateAppxPackageOnBuild>
+    <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+    <PackageCertificateThumbprint></PackageCertificateThumbprint>
+    <AppxPackageDir>.\msix_output\</AppxPackageDir>
+    <GenerateAppxManifest>true</GenerateAppxManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Catalyst" Version="1.0.64863" />
+    <PackageReference Include="Catalyst.Models.English" Version="1.0.30952" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Embed all Tarot card images as resources packed into the exe -->
+    <Resource Include="Resources\Tarot\*.jpg" />
+    <Resource Include="Resources\app_bg.png" />
+    <Resource Include="Resources\app_icon.png" />
+    <Resource Include="Resources\intro.jpg" />
+    <!-- Embed the large English word list as an embedded resource -->
+    <EmbeddedResource Include="Resources\words_large.txt" />
+  </ItemGroup>
+
+</Project>
