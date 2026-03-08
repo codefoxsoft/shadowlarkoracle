@@ -1,0 +1,18 @@
+# .NET Core / WPF
+[Bb]in/
+[Oo]bj/
+
+# Test and release outputs
+testr/
+msix_output/
+*.zip
+
+# Visual Studio / Visual Studio Code
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Operating System Files
+.DS_Store
+Thumbs.db

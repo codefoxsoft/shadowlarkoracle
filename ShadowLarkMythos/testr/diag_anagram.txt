@@ -1,3 +1,0 @@
-Input: christopher
-rawResults.Count: 50
-First: christopher
